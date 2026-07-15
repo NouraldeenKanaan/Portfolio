@@ -376,30 +376,46 @@ document.querySelectorAll('.magnetic-btn').forEach(btn => {
 // ============================================
 const contactForm = document.querySelector('.contact-form');
 
+// 🔴 ضع هنا رابط الـ Web App يلي حصلت عليه من Google Apps Script
+const GAS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyragfsUhqgsdDcPDhFQdorigSfjmVFaOmW9lgE438xh6n6hdiswkyZb09VXQMxVs6S-Q/exec';
+
 if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
+    contactForm.addEventListener('submit', async (e) => {
         e.preventDefault();
-        
-        // Get form data
-        const formData = new FormData(contactForm);
-        const data = Object.fromEntries(formData);
-        
-        // Simulate form submission
+
         const submitBtn = contactForm.querySelector('button[type="submit"]');
+        const statusEl = document.getElementById('formStatus');
         const originalText = submitBtn.innerHTML;
-        
+
         submitBtn.innerHTML = '<span>Sending...</span>';
         submitBtn.disabled = true;
-        
+        if (statusEl) statusEl.textContent = '';
+
+        const formData = new FormData(contactForm);
+
+        try {
+            const response = await fetch(GAS_ENDPOINT, {
+                method: 'POST',
+                body: formData
+            });
+            const result = await response.json();
+
+            if (result.success) {
+                submitBtn.innerHTML = '<span>Message Sent!</span>';
+                contactForm.reset();
+            } else {
+                submitBtn.innerHTML = '<span>Failed. Try Again</span>';
+                if (statusEl) statusEl.textContent = result.message || 'Something went wrong.';
+            }
+        } catch (error) {
+            submitBtn.innerHTML = '<span>Failed. Try Again</span>';
+            if (statusEl) statusEl.textContent = 'Network error. Please try again later.';
+        }
+
         setTimeout(() => {
-            submitBtn.innerHTML = '<span>Message Sent!</span>';
-            contactForm.reset();
-            
-            setTimeout(() => {
-                submitBtn.innerHTML = originalText;
-                submitBtn.disabled = false;
-            }, 2000);
-        }, 1500);
+            submitBtn.innerHTML = originalText;
+            submitBtn.disabled = false;
+        }, 2500);
     });
 }
 
