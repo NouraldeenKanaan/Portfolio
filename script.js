@@ -376,9 +376,6 @@ document.querySelectorAll('.magnetic-btn').forEach(btn => {
 // ============================================
 const contactForm = document.querySelector('.contact-form');
 
-// 🔴 ضع هنا رابط الـ Web App يلي حصلت عليه من Google Apps Script
-const GAS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzzHC2Riv_hETQzxPZn1V6KBgb3biWhSmToqXy9K7HSyjRYf5C75U4wQKT5LQz-raxqWA/exec';
-
 if (contactForm) {
     contactForm.addEventListener('submit', async (e) => {
         e.preventDefault();
@@ -392,12 +389,12 @@ if (contactForm) {
         if (statusEl) statusEl.textContent = '';
 
         const formData = new FormData(contactForm);
-        const params = new URLSearchParams();
-        formData.forEach((value, key) => params.append(key, value));
 
         try {
-            const response = await fetch(`${GAS_ENDPOINT}?${params.toString()}`, {
-                method: 'GET'
+            const response = await fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                headers: { 'Accept': 'application/json' },
+                body: formData
             });
             const result = await response.json();
 
