@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nouraldeen Kanaan Portfolio - Specializing in C#, .NET 8, SQL Server, REST APIs, and Enterprise Applications">
+    <meta name="keywords" content=".NET Developer, C#, SQL Server, Software Engineer, Full Stack Developer">
+    <meta name="author" content=".NET Software Engineer">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Nouraldeen Kanaan Portfolio">
+    <meta property="og:description" content="Expert .NET Developer specializing in enterprise applications, REST APIs, and database design">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourportfolio.com">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Senior .NET Software Engineer Portfolio">
+    <meta name="twitter:description" content="Expert .NET Developer specializing in enterprise applications">
+    
+    <title>Nouraldeen Kanaan | Portfolio</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="shortcut icon" href="favicon.svg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": ".NET Software Engineer",
+        "jobTitle": "Senior .NET Software Engineer",
+        "description": "Expert .NET Developer specializing in enterprise applications",
+        "url": "https://yourportfolio.com"
+    }
+    </script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <div class="loader-circle"></div>
+            <div class="loader-circle"></div>
+        </div>
+        <p class="loading-text">Loading Experience...</p>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div id="cursor"></div>
+    <div id="cursor-follower"></div>
+
+    <!-- Particles Background -->
+    <div id="particles"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-text">&lt;.NET /&gt;</span>
+            </a>
+            <div class="nav-menu">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#tech-stack" class="nav-link">Tech Stack</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button id="theme-toggle" class="theme-toggle">
+                <span class="theme-icon">🌙</span>
+            </button>
+            <button id="mobile-menu-toggle" class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background">
+            <div class="glowing-circle circle-1"></div>
+            <div class="glowing-circle circle-2"></div>
+            <div class="glowing-circle circle-3"></div>
+            <div class="floating-icon icon-1">💻</div>
+            <div class="floating-icon icon-2">🔧</div>
+            <div class="floating-icon icon-3">⚡</div>
+            <div class="floating-icon icon-4">🎯</div>
+            <div class="floating-icon icon-5">🚀</div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-left">
+                <p class="hero-greeting">Hello, I'm Nouraldeen Kanaan</p>
+                <h1 class="hero-name">
+                    <span class="name-line">Nouraldeen Kanaan</span>
+                </h1>
+                <h2 class="hero-role">.NET Software Engineer</h2>
+                <p class="hero-headline">Building scalable applications with modern .NET technologies</p>
+                
+                <div class="typing-container">
+                    <span class="typing-text"></span>
+                    <span class="typing-cursor">|</span>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary magnetic-btn">
+                        <span>Contact Me</span>
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="https://drive.google.com/file/d/1Csh7zntd8Ug0jRGHFDYEipV8pk7BYy5S/view?usp=drive_link" class="btn btn-secondary magnetic-btn" target="_blank">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                        </svg>
+                        <span>Download Resume</span>
+                    </a>
+                </div>
+                
+                <div class="hero-social">
+                    <a href="https://github.com/NouraldeenKanaan" class="social-link" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                    <a href="https://www.youtube.com/@Nouraldeen_Kanaan" class="social-link" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/NourKen3an" class="social-link" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-right">
+                <div class="hero-image-container">
+                    <div class="hero-image-wrapper">
+                        <div class="profile-ring"></div>
+                        <div class="profile-photo-frame">
+                            <img src="profile.jpg" alt="Nouraldeen Kanaan" class="profile-photo">
+                        </div>
+                        <div class="profile-badge">
+                            <span>&lt;.NET /&gt;</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <p>Scroll to explore</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-header">
+            <p class="section-subtitle">Get to know me</p>
+            <h2 class="section-title">About Me</h2>
+            <div class="section-divider"></div>
+        </div>
+        
+        <div class="about-content">
+            <div class="about-card">
+                <h3 class="about-title">Professional Summary</h3>
+                <p class="about-description">
+                    I am a passionate Senior .NET Software Engineer with extensive experience in building scalable enterprise applications. 
+                    My expertise spans across C#, .NET 8, SQL Server, and modern web technologies. I specialize in creating robust 
+                    backend systems, REST APIs, and database architectures that power business-critical applications.
+                </p>
+                <p class="about-description">
+                    With a strong foundation in software engineering principles and a commitment to clean code, I deliver 
+                    high-quality solutions that meet both technical requirements and business objectives. I thrive in 
+                    collaborative environments and am constantly learning new technologies to stay at the forefront of 
+                    software development.
+                </p>
+            </div>
+            
+            <div class="timeline-container">
+                <h3 class="timeline-title">Career Journey</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>C++ Fundamentals</h4>
+                            <p>Started programming journey with C++</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Desktop Applications</h4>
+                            <p>Built Windows desktop applications</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>.NET Development</h4>
+                            <p>Transitioned to .NET framework</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>REST APIs</h4>
+                            <p>Mastered API development</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Client-Server Systems</h4>
+                            <p>Enterprise architecture design</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Scalable Business Applications</h4>
+                            <p>Building enterprise solutions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Projects Completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-label">Technologies</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="10">0</div>
+                    <div class="stat-label">Certificates</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="8">0</div>
+                    <div class="stat-label">Years Learning</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tech-stack" class="tech-stack">
+        <div class="section-header">
+            <p class="section-subtitle">My toolbox</p>
+            <h2 class="section-title">Tech Stack</h2>
+            <div class="section-divider"></div>
+        </div>
+        
+        <div class="tech-grid">
+            <div class="tech-category">
+                <h3 class="category-title">Programming</h3>
+                <div class="tech-items">
+                    <div class="tech-card">
+                        <div class="tech-icon">C#</div>
+                        <span class="tech-name">C#</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">C++</div>
+                        <span class="tech-name">C++</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">SQL</div>
+                        <span class="tech-name">SQL</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">T-SQL</div>
+                        <span class="tech-name">T-SQL</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tech-category">
+                <h3 class="category-title">Frameworks & Libraries</h3>
+                <div class="tech-items">
+                    <div class="tech-card">
+                        <div class="tech-icon">.NET</div>
+                        <span class="tech-name">.NET Framework</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">.NET</div>
+                        <span class="tech-name">.NET</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">ADO.NET</div>
+                        <span class="tech-name">ADO.NET</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">REST</div>
+                        <span class="tech-name">RESTful APIs</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">ASP.NET</div>
+                        <span class="tech-name">ASP.NET Core</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tech-category">
+                <h3 class="category-title">Database Management</h3>
+                <div class="tech-items">
+                    <div class="tech-card">
+                        <div class="tech-icon">SQL Server</div>
+                        <span class="tech-name">Microsoft SQL Server</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tech-category">
+                <h3 class="category-title">Architecture</h3>
+                <div class="tech-items">
+                    <div class="tech-card">
+                        <div class="tech-icon">3-Tier</div>
+                        <span class="tech-name">3-Tier</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">OOP</div>
+                        <span class="tech-name">OOP</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">DTO</div>
+                        <span class="tech-name">DTO</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">SP</div>
+                        <span class="tech-name">Stored Procedures</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tech-category">
+                <h3 class="category-title">Tools</h3>
+                <div class="tech-items">
+                    <div class="tech-card">
+                        <div class="tech-icon">Git</div>
+                        <span class="tech-name">Git</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">VS</div>
+                        <span class="tech-name">Visual Studio</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-header">
+            <p class="section-subtitle">My work</p>
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="section-divider"></div>
+        </div>
+        
+        <div class="projects-container">
+            <div class="project-card project-left">
+                <div class="project-image">
+                    <div class="project-placeholder">
+                        <svg viewBox="0 0 400 300" class="project-svg">
+                            <rect x="0" y="0" width="400" height="300" fill="#1E293B"/>
+                            <text x="200" y="150" text-anchor="middle" fill="#3B82F6" font-size="24">Mosque Management</text>
+                        </svg>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Mosque Management System</h3>
+                    <p class="project-description">
+                        Developed a scalable Client–Server mosque management system with a Windows Forms client and ASP.NET Core Web API, enabling centralized management of students, employees, courses, payroll, and financial operations.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">C#</span>
+                        <span class="tech-badge">.NET 8</span>
+                        <span class="tech-badge">Windows Forms</span>
+                        <span class="tech-badge">ASP.NET Core</span>
+                        <span class="tech-badge">SQL Server</span>
+                        <span class="tech-badge">ADO.NET</span>
+                        <span class="tech-badge">RESTful API</span>
+                        <span class="tech-badge">Stored Procedures</span>
+                        <span class="tech-badge">3-Tier Architecture</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/NouraldeenKanaan/Mosque-Management-System" class="btn btn-sm btn-primary">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="project-card project-right">
+                <div class="project-content">
+                    <h3 class="project-title">3Tier CRUD Operations Generator</h3>
+                    <p class="project-description">
+                        Architected an automated C# desktop engine that generates asynchronous BLL/DAL layers and DTOs for SQL Server schemas to eliminate manual backend bootstrapping.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">C#</span>
+                        <span class="tech-badge">.NET</span>
+                        <span class="tech-badge">Asynchronous ADO.NET</span>
+                        <span class="tech-badge">DTOs</span>
+                        <span class="tech-badge">T-SQL</span>
+                        <span class="tech-badge">Microsoft SQL Server</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/NouraldeenKanaan/3Tier-CRUD-CodeGenerator" class="btn btn-sm btn-primary">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+                <div class="project-image">
+                    <div class="project-placeholder">
+                        <svg viewBox="0 0 400 300" class="project-svg">
+                            <rect x="0" y="0" width="400" height="300" fill="#1E293B"/>
+                            <text x="200" y="150" text-anchor="middle" fill="#38BDF8" font-size="24">CRUD Generator</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="project-card project-left">
+                <div class="project-image">
+                    <div class="project-placeholder">
+                        <svg viewBox="0 0 400 300" class="project-svg">
+                            <rect x="0" y="0" width="400" height="300" fill="#1E293B"/>
+                            <text x="200" y="150" text-anchor="middle" fill="#06B6D4" font-size="24">Licensing System</text>
+                        </svg>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Driver & Vehicle Licensing Management System (DVLD)</h3>
+                    <p class="project-description">
+                        Designed and implemented a comprehensive desktop application managing user authentication, customer records, test scheduling, appointment management, and license issuance.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">C#</span>
+                        <span class="tech-badge">.NET Framework</span>
+                        <span class="tech-badge">ADO.NET</span>
+                        <span class="tech-badge">Microsoft SQL Server</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/NouraldeenKanaan/DVLD" class="btn btn-sm btn-primary">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="project-card project-right">
+                <div class="project-content">
+                    <h3 class="project-title">Automated Teller Machine (ATM) Simulation</h3>
+                    <p class="project-description">
+                        Developed a functional ATM simulation supporting core banking operations including balance inquiry, withdrawals, deposits, and user authentication.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">C#</span>
+                        <span class="tech-badge">.NET Framework</span>
+                        <span class="tech-badge">ADO.NET</span>
+                        <span class="tech-badge">Microsoft SQL Server</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/NouraldeenKanaan/ATM" class="btn btn-sm btn-primary">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+                <div class="project-image">
+                    <div class="project-placeholder">
+                        <svg viewBox="0 0 400 300" class="project-svg">
+                            <rect x="0" y="0" width="400" height="300" fill="#1E293B"/>
+                            <text x="200" y="150" text-anchor="middle" fill="#3B82F6" font-size="24">ATM Simulation</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="project-card project-left">
+                <div class="project-image">
+                    <div class="project-placeholder">
+                        <svg viewBox="0 0 400 300" class="project-svg">
+                            <rect x="0" y="0" width="400" height="300" fill="#1E293B"/>
+                            <text x="200" y="150" text-anchor="middle" fill="#38BDF8" font-size="24">Banking System</text>
+                        </svg>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Banking System Simulation</h3>
+                    <p class="project-description">
+                        Created a console-based banking application implementing fundamental banking operations using object-oriented programming principles.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">C++</span>
+                        <span class="tech-badge">Object-Oriented Programming</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/NouraldeenKanaan/BankSystem" class="btn btn-sm btn-primary">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section-header">
+            <p class="section-subtitle">Expertise</p>
+            <h2 class="section-title">Skills</h2>
+            <div class="section-divider"></div>
+        </div>
+        
+        <div class="skills-container">
+            <div class="skill-item">
+                <div class="skill-circle" data-percent="95">
+                    <svg class="skill-svg" viewBox="0 0 100 100">
+                        <circle class="skill-bg" cx="50" cy="50" r="45"/>
+                        <circle class="skill-progress" cx="50" cy="50" r="45"/>
+                    </svg>
+                    <span class="skill-percent">95%</span>
+                </div>
+                <h4 class="skill-name">Backend</h4>
+            </div>
+            
+            <div class="skill-item">
+                <div class="skill-circle" data-percent="90">
+                    <svg class="skill-svg" viewBox="0 0 100 100">
+                        <circle class="skill-bg" cx="50" cy="50" r="45"/>
+                        <circle class="skill-progress" cx="50" cy="50" r="45"/>
+                    </svg>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <h4 class="skill-name">Database</h4>
+            </div>
+            
+            <div class="skill-item">
+                <div class="skill-circle" data-percent="88">
+                    <svg class="skill-svg" viewBox="0 0 100 100">
+                        <circle class="skill-bg" cx="50" cy="50" r="45"/>
+                        <circle class="skill-progress" cx="50" cy="50" r="45"/>
+                    </svg>
+                    <span class="skill-percent">88%</span>
+                </div>
+                <h4 class="skill-name">Architecture</h4>
+            </div>
+            
+            <div class="skill-item">
+                <div class="skill-circle" data-percent="92">
+                    <svg class="skill-svg" viewBox="0 0 100 100">
+                        <circle class="skill-bg" cx="50" cy="50" r="45"/>
+                        <circle class="skill-progress" cx="50" cy="50" r="45"/>
+                    </svg>
+                    <span class="skill-percent">92%</span>
+                </div>
+                <h4 class="skill-name">Problem Solving</h4>
+            </div>
+            
+            <div class="skill-item">
+                <div class="skill-circle" data-percent="85">
+                    <svg class="skill-svg" viewBox="0 0 100 100">
+                        <circle class="skill-bg" cx="50" cy="50" r="45"/>
+                        <circle class="skill-progress" cx="50" cy="50" r="45"/>
+                    </svg>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <h4 class="skill-name">Algorithms</h4>
+            </div>
+            
+            <div class="skill-item">
+                <div class="skill-circle" data-percent="94">
+                    <svg class="skill-svg" viewBox="0 0 100 100">
+                        <circle class="skill-bg" cx="50" cy="50" r="45"/>
+                        <circle class="skill-progress" cx="50" cy="50" r="45"/>
+                    </svg>
+                    <span class="skill-percent">94%</span>
+                </div>
+                <h4 class="skill-name">OOP</h4>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="section-header">
+            <p class="section-subtitle">What I offer</p>
+            <h2 class="section-title">Services</h2>
+            <div class="section-divider"></div>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3 class="service-title">Desktop Applications</h3>
+                <p class="service-description">Building robust Windows desktop applications using WinForms and WPF with modern UI design.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🔌</div>
+                <h3 class="service-title">REST APIs</h3>
+                <p class="service-description">Designing and developing scalable RESTful APIs using ASP.NET Core with best practices.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🗄️</div>
+                <h3 class="service-title">Database Design</h3>
+                <p class="service-description">Creating optimized database schemas, stored procedures, and complex queries in SQL Server.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🔧</div>
+                <h3 class="service-title">SQL Server Development</h3>
+                <p class="service-description">Expert SQL Server development including performance tuning and database optimization.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🪟</div>
+                <h3 class="service-title">Windows Forms</h3>
+                <p class="service-description">Developing user-friendly Windows Forms applications with custom controls and layouts.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">⚙️</div>
+                <h3 class="service-title">Backend Development</h3>
+                <p class="service-description">Building powerful backend systems with .NET, implementing business logic and data processing.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <p class="section-subtitle">Get in touch</p>
+            <h2 class="section-title">Contact Me</h2>
+            <div class="section-divider"></div>
+        </div>
+        
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3 class="contact-title">Let's work together</h3>
+                <p class="contact-description">
+                    I'm always interested in hearing about new projects and opportunities. 
+                    Whether you have a question or just want to say hi, feel free to reach out!
+                </p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-text">
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:nourkn3ann@gmail.com" class="contact-value">nourkn3ann@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-text">
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+963951989073" class="contact-value">+963 951 989 073</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-text">
+                            <span class="contact-label">Location</span>
+                            <span class="contact-value">Latakia, Syria</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-social">
+                    <a href="https://github.com/NouraldeenKanaan" class="social-link-large" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        GitHub
+                    </a>
+                    <a href="https://www.youtube.com/@Nouraldeen_Kanaan" class="social-link-large" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        YouTube
+                    </a>
+                    <a href="https://www.facebook.com/NourKen3an" class="social-link-large" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        Facebook
+                    </a>
+                </div>
+            </div>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" class="form-input" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" class="form-input" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="subject" class="form-input" placeholder="Subject" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" class="form-input form-textarea" placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large">
+                    <span>Send Message</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-text">&lt;.NET /&gt;</span>
+            </div>
+            <p class="footer-text">Building the future with .NET</p>
+            <div class="footer-social">
+                <a href="https://github.com/NouraldeenKanaan" class="footer-social-link" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                </a>
+                <a href="https://www.youtube.com/@Nouraldeen_Kanaan" class="footer-social-link" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                </a>
+                <a href="https://www.facebook.com/NourKen3an" class="footer-social-link" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                </a>
+            </div>
+            <p class="footer-copyright">© 2026 .NET Software Engineer. All rights reserved.</p>
+        </div>
+        
+        <button id="back-to-top" class="back-to-top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 15l-6-6-6 6"/>
+            </svg>
+        </button>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
