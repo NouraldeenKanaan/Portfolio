@@ -618,14 +618,52 @@ window.addEventListener('offline', () => {
 });
 
 // ============================================
+// PROJECT IMAGE SLIDESHOWS (auto-rotate every 3s)
+// ============================================
+function initProjectSlideshows() {
+    const slideshows = document.querySelectorAll('.project-slideshow');
+
+    slideshows.forEach((slideshow) => {
+        const slides = slideshow.querySelectorAll('.project-slide');
+        if (slides.length <= 1) return;
+
+        const dotsContainer = slideshow.querySelector('.slideshow-dots');
+        let currentIndex = 0;
+
+        if (dotsContainer) {
+            slides.forEach((_, i) => {
+                const dot = document.createElement('span');
+                dot.classList.add('dot');
+                if (i === 0) dot.classList.add('active');
+                dotsContainer.appendChild(dot);
+            });
+        }
+
+        const dots = dotsContainer ? dotsContainer.querySelectorAll('.dot') : [];
+
+        setInterval(() => {
+            slides[currentIndex].classList.remove('active');
+            if (dots[currentIndex]) dots[currentIndex].classList.remove('active');
+
+            currentIndex = (currentIndex + 1) % slides.length;
+
+            slides[currentIndex].classList.add('active');
+            if (dots[currentIndex]) dots[currentIndex].classList.add('active');
+        }, 3000);
+    });
+}
+
+// ============================================
 // INITIALIZE ON DOM READY
 // ============================================
 if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', () => {
         // Additional initialization if needed
+        initProjectSlideshows();
     });
 } else {
     // DOM is already ready
+    initProjectSlideshows();
 }
 
 // ============================================
